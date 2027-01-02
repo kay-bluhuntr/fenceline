@@ -33,10 +33,10 @@
   "author": "Kayode",
   "license": "MIT",
   "devDependencies": {
-    "ajv": "8.20.0",
+    "ajv": "8.21.0",
     "ajv-formats": "3.0.1",
     "esbuild": "0.28.2",
-    "playwright": "1.64.0"
+    "playwright": "1.66.1"
   },
   "private": true,
   "type": "module",
@@ -44,6 +44,6 @@
     "node": ">=20"
   },
   "dependencies": {
-    "ws": "^8.22.0"
+    "ws": "^8.23.4"
   }
 }
